@@ -13,7 +13,7 @@ Shared: False
 Parents: 0AOHvcBoheyBnUk9PVA  
 Folder 'example' created  
 
-## step 2 - update file
+## step 2 - upload file
 $ drive upload -f soapui*.xml -p 0B-HvcBoheyBnZndncFFMN1B1bjA            
 Id: 0B-HvcBoheyBnZVJqOUtNVVl2S0k  
 Title: soapui-settings.xml  
