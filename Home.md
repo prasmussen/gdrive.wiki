@@ -2,16 +2,16 @@ my 5 cents
 
 # how to update to a folder
 ## step 1 - create target folder
-$ drive folder -t example 
-**Id: 0B-HvcBoheyBnZndncFFMN1B1bjA** 
-Title: example 
-Size: 0.0 B 
-Created: 2015-07-18 20:23:21 
-Modified: 2015-07-18 20:23:20 
-Owner: tesisquare pte 
-Shared: False 
-Parents: 0AOHvcBoheyBnUk9PVA 
-Folder 'example' created 
+$ drive folder -t example  
+**Id: 0B-HvcBoheyBnZndncFFMN1B1bjA**  
+Title: example  
+Size: 0.0 B  
+Created: 2015-07-18 20:23:21  
+Modified: 2015-07-18 20:23:20  
+Owner: tesisquare pte  
+Shared: False  
+Parents: 0AOHvcBoheyBnUk9PVA  
+Folder 'example' created  
 
 ## step 2 - update file
 $ drive upload -f soapui*.xml -p 0B-HvcBoheyBnZndncFFMN1B1bjA          
