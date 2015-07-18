@@ -1,4 +1,4 @@
-my 5 cents :) (francisco.mancardi@gmail.com)
+my 5 cents :)
 
 # how to upload to a folder
 ## step 1 - create target folder
