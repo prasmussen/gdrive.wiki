@@ -1,6 +1,6 @@
-my 5 cents
+my 5 cents :) (francisco.mancardi@gmail.com)
 
-# how to update to a folder
+# how to upload to a folder
 ## step 1 - create target folder
 $ drive folder -t example  
 **Id: 0B-HvcBoheyBnZndncFFMN1B1bjA**  
