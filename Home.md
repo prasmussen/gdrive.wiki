@@ -1,7 +1,12 @@
-my 5 cents :)
+# Installation
+## Debian/Ubuntu
+```
+wget -O drive https://drive.google.com/uc?id=0B3X9GlR6Embnb095MGxEYmJhY2c
+sudo install drive /usr/local/bin/drive
+```
 
-# how to upload to a folder
-## step 1 - create target folder
+# How to upload to a folder
+## Step 1: Create target folder
     
     $ drive folder -t example  
     **Id: 0B-HvcBoheyBnZndncFFMN1B1bjA**  
@@ -14,7 +19,7 @@ my 5 cents :)
     Parents: 0AOHvcBoheyBnUk9PVA  
     Folder 'example' created  
 
-## step 2 - upload file
+## Step 2: Upload file
     $ drive upload -f soapui*.xml -p 0B-HvcBoheyBnZndncFFMN1B1bjA            
     Id: 0B-HvcBoheyBnZVJqOUtNVVl2S0k  
     Title: soapui-settings.xml  
