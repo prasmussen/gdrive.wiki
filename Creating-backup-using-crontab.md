@@ -19,3 +19,7 @@ rm -rf /tmp/$( date '+%Y-%m-%d' )
 
 `# Remove file`  <br>
 rm -rf /tmp/$( date '+%Y-%m-%d' ).tar.gz
+
+
+**Add in cron.**
+**To run /bin/bash location of your .sh file**
