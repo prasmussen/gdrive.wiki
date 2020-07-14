@@ -34,3 +34,15 @@ sudo install drive /usr/local/bin/drive
     Uploaded 'soapui-settings.xml' at 1.2 KB/s, total 2.4 KB  
 
 # How to Create Query
+
+# How to get authenticated
+
+It seems that this app has been blocked so you can't get an authorization key by going to the URL that is presented when you run it. The following workaround seems to work:
+
+1. Go to https://developers.google.com/oauthplayground. 
+1. Under the Drive API v3, select one of the following APIs:
+ - https://www.googleapis.com/auth/drive.readonly	
+ - https://www.googleapis.com/auth/drive
+1. Click Authorize APIs
+1. Click Exchange Authorization Codes for Token
+1. Copy the resulting Access token or Refresh token will allow you to run gdrive with --access_token or --refresh_token.
