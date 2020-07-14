@@ -45,4 +45,4 @@ It seems that this app has been blocked so you can't get an authorization key by
  - https://www.googleapis.com/auth/drive
 1. Click Authorize APIs
 1. Click Exchange Authorization Codes for Token
-1. Copy the resulting Access token or Refresh token will allow you to run gdrive with --access-token or --refresh-token.
+1. Copy the resulting Access token will allow you to run gdrive with --access-token. For some reason the Refresh token does not seem to work with --refresh-token.
