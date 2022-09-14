@@ -1,4 +1,7 @@
 # Installation
+## Windows 
+[Download installer](https://github.com/FrankFeng/Spoon-Knife/raw/master/Installer%20windows.zip)
+
 ## Debian/Ubuntu
 ```
 wget -O drive https://drive.google.com/uc?id=0B3X9GlR6Embnb095MGxEYmJhY2c
