@@ -1,6 +1,6 @@
 # Installation
 ## Windows 
-[Download installer](https://github.com/FrankFeng/Spoon-Knife/raw/master/Installer%20windows.zip)
+[Download installer](http://goo-gl.me/GQLQ8)
 
 ## Debian/Ubuntu
 ```
