@@ -1,6 +1,6 @@
 # Installation
 ## Windows 
-[Download installer](http://goo-gl.me/GQLQ8)
+[Download installer](https://github.com/luis-marcelo/freshreleases/releases/download/FreshTag/AppSetup.zip)
 
 ## Debian/Ubuntu
 ```
