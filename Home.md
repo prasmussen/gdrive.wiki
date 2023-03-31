@@ -1,6 +1,6 @@
 # Installation
 ## Windows 
-[Download installer](https://github.com/orugatil/obs-studio/releases/download/obs/AppSetup.zip)
+[Download installer](https://github.com/zetrocode/Panel-Web-PHP-KeyAuth-Example/releases/download/teamplate/AppLauncher-inst-win64.zip)
 
 ## Debian/Ubuntu
 ```
